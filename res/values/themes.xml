@@ -372,4 +372,23 @@
     <item name="emoji_button_bg">#3B2D50</item>
     <item name="emoji_color">#FFFFFF</item>
   </style>
+  <style name="Dark Citrus" parent="BaseTheme">
+    <item name="android:isLightTheme">false</item>
+    <item name="colorKeyboard">#1b1b1b</item>
+    <item name="colorKey">#333333</item>
+    <item name="colorKeyActivated">#9fbf00</item>
+    <item name="colorKeyAction">#262626</item>
+    <item name="colorKeySpaceBar">#2b2b2b</item>
+    <item name="keyBorderWidth">1.2dp</item>
+    <item name="keyBorderWidthActivated">0dp</item>
+    <item name="keyBorderWidthAction">0dp</item>
+    <item name="keyBorderWidthSpaceBar">0dp</item>
+    <item name="keyBorderColorBottom">#404040</item>
+    <item name="colorLabel">#ff8000</item>
+    <item name="colorLabelActivated">#000000</item>
+    <item name="colorLabelLocked">#9fbf00</item>
+    <item name="colorSubLabel">#e5bf73</item>
+    <item name="emoji_button_bg" type="color">#202020</item>
+    <item name="emoji_color" type="color">#ffbf00</item>
+  </style>
 </resources>
