@@ -372,7 +372,7 @@
     <item name="emoji_button_bg">#3B2D50</item>
     <item name="emoji_color">#FFFFFF</item>
   </style>
-  <style name="Dark Citrus" parent="BaseTheme">
+  <style name="DarkCitrus" parent="BaseTheme">
     <item name="android:isLightTheme">false</item>
     <item name="colorKeyboard">#1b1b1b</item>
     <item name="colorKey">#333333</item>
